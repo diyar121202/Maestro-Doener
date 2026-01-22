@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Menü</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+    }
+    .menu {
+      width: 80%;
+      margin: 0 auto;
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+    }
+    .menu h1 {
+      text-align: center;
+      color: #333;
+    }
+    .category {
+      margin-top: 20px;
+    }
+    .category h2 {
+      color: #555;
+    }
+    .dish {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px solid #ddd;
+    }
+    .dish:last-child {
+      border-bottom: none;
+    }
+    .dish-name {
+      font-weight: bold;
+    }
+    .price {
+      color: #e74c3c;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="menu">
+    <h1>Restaurant Menü</h1>
+
+    <div class="category">
+      <h2>Vorspeisen</h2>
+      <div class="dish">
+        <span class="dish-name">Bruschetta</span>
+        <span class="price">€5,00</span>
+      </div>
+      <div class="dish">
+        <span class="dish-name">Frittierte Oliven</span>
+        <span class="price">€4,50</span>
+      </div>
+    </div>
+
+    <div class="category">
+      <h2>Hauptgerichte</h2>
+      <div class="dish">
+        <span class="dish-name">Spaghetti Bolognese</span>
+        <span class="price">€12,00</span>
+      </div>
+      <div class="dish">
+        <span class="dish-name">Pizza Margherita</span>
+        <span class="price">€10,00</span>
+      </div>
+    </div>
+
+    <div class="category">
+      <h2>Desserts</h2>
+      <div class="dish">
+        <span class="dish-name">Tiramisu</span>
+        <span class="price">€6,00</span>
+      </div>
+      <div class="dish">
+        <span class="dish-name">Panna Cotta</span>
+        <span class="price">€5,50</span>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
